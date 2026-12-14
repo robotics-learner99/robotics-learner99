@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm a Robotics & Electronics Enthusiast! 👋
 
-<!--
-**robotics-learner99/robotics-learner99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm exploring the exciting world of electronics, programming and robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤖 My Interests
+- Robotics
+- Arduino and ESP32
+- Electronics
+- Embedded Systems
+- IoT Projects
+- Linux
+
+## 💻 Technologies I'm Learning
+- C and C++
+- Arduino IDE
+- Git and GitHub
+- Linux
+- ESP32 Programming
+
+## 🚀 My Projects
+- Arduino LED Blinking
+- ESP32 LED Control
+- Bluetooth-Controlled Robot Car
+- Sensor-Based Electronics Projects
+
+## 🎯 My Goal
+To learn, experiment and build innovative robotics and electronics projects.
+
+Thanks for visiting my profile!
